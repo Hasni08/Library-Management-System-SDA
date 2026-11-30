@@ -9,7 +9,7 @@ A full Java desktop application built using **Java Swing + JDBC** with a **dual-
 
 ## ✨ Features
 
-### Member Management *(Huzaifa + Hasnain — SQL Server)*
+### Member Management *(Huzaifa + Hassan — SQL Server)*
 - Register new library members (Name, Email, Phone, Address)
 - View all members in a sortable table
 - Delete members with confirmation dialog
