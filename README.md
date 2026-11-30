@@ -120,14 +120,3 @@ java -cp "bin;lib/sqlite-jdbc-3.28.0.jar;lib/mssql-jdbc-13.4.0.jre11.jar" MainMe
 ![Swing](https://img.shields.io/badge/Java_Swing-GUI-blue?style=flat-square)
 ![Agile](https://img.shields.io/badge/Agile-Scrum-27AE60?style=flat-square)
 
----
-
-## 👥 Team & Contributions
-
-| Member | GitHub | Contribution |
-|--------|--------|-------------|
-| Abdullah Manzoor Mallick | [@Abdullah-07s](https://github.com/Abdullah-07s) | Scrum Master & PO · `DBConnection.java` · `IssueBook.java` · `ReturnBook.java` · `MainMenu.java` · SQLite architecture |
-| Huzaifa | [@HuzM1001](https://github.com/HuzM1001) | `MemberForm.java` · `MemberList.java` · SQL Server integration |
-| Hasnain | [@Hasni08](https://github.com/Hasni08) | Requirements · SRS · Testing |
-
----
