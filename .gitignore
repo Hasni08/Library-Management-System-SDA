@@ -1,0 +1,15 @@
+# Compiled classes
+bin/
+*.class
+
+# Database file (auto-generated on first run)
+library.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
